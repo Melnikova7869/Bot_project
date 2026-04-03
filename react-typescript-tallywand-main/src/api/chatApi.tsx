@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const API_BASE_URL = 'http://localhost:8000'; // Или ваш реальный URL бэкенда
+const API_BASE_URL = 'http://mentorgpt.nail777.ru:8000/'; // Или ваш реальный URL бэкенда
 
 const api = axios.create({
   baseURL: API_BASE_URL,
